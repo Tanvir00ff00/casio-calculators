@@ -1,0 +1,542 @@
+[
+  {
+    "id": "EY005",
+    "name": "fx-570/991CW",
+    "variants": [
+      "fx-570CW",
+      "fx-991CW"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "EY001",
+    "name": "fx-82/85/350CW",
+    "variants": [
+      "fx-82CW",
+      "fx-85CW",
+      "fx-350CW"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "CY234",
+    "name": "fx-570/991EX",
+    "variants": [
+      "fx-570EX",
+      "fx-991EX"
+    ],
+    "language": "English",
+    "family": "EX"
+  },
+  {
+    "id": "CY230",
+    "name": "fx-82/85/350EX",
+    "variants": [
+      "fx-82EX",
+      "fx-85EX",
+      "fx-350EX"
+    ],
+    "language": "English",
+    "family": "EX"
+  },
+  {
+    "id": "FY505",
+    "name": "fx-9910CW",
+    "variants": [
+      "fx-9910CW"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "CY240",
+    "name": "fx-530AZ",
+    "variants": [
+      "fx-530AZ"
+    ],
+    "language": "Japanese",
+    "family": "Regional"
+  },
+  {
+    "id": "EY032",
+    "name": "fx-550AZ",
+    "variants": [
+      "fx-550AZ"
+    ],
+    "language": "Japanese",
+    "family": "Regional"
+  },
+  {
+    "id": "FY532",
+    "name": "fx-550AZS",
+    "variants": [
+      "fx-550AZS"
+    ],
+    "language": "Japanese",
+    "family": "Regional"
+  },
+  {
+    "id": "CY258",
+    "name": "fx-570/991AR X",
+    "variants": [
+      "fx-570AR X",
+      "fx-991AR X"
+    ],
+    "language": "Arabic",
+    "family": "EX"
+  },
+  {
+    "id": "EY039",
+    "name": "fx-570/991LA CW",
+    "variants": [
+      "fx-570LA CW",
+      "fx-991LA CW"
+    ],
+    "language": "Latin America",
+    "family": "CW"
+  },
+  {
+    "id": "CY272",
+    "name": "fx-570/991LA X",
+    "variants": [
+      "fx-570LA X",
+      "fx-991LA X"
+    ],
+    "language": "Latin America",
+    "family": "EX"
+  },
+  {
+    "id": "EY011",
+    "name": "fx-570/991SP CW",
+    "variants": [
+      "fx-570SP CW",
+      "fx-991SP CW"
+    ],
+    "language": "Spanish",
+    "family": "CW"
+  },
+  {
+    "id": "CY268",
+    "name": "fx-570/991SP X/X II",
+    "variants": [
+      "fx-570SP X",
+      "fx-991SP X",
+      "fx-570SP X II",
+      "fx-991SP X II"
+    ],
+    "language": "Spanish",
+    "family": "EX"
+  },
+  {
+    "id": "FY546",
+    "name": "fx-570MY CW",
+    "variants": [
+      "fx-570MY CW"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "CY298",
+    "name": "fx-580VN X",
+    "variants": [
+      "fx-580VN X"
+    ],
+    "language": "Vietnamese",
+    "family": "EX"
+  },
+  {
+    "id": "EY047",
+    "name": "fx-810DE CW",
+    "variants": [
+      "fx-810DE CW"
+    ],
+    "language": "German",
+    "family": "CW"
+  },
+  {
+    "id": "CY270",
+    "name": "fx-82/350LA X",
+    "variants": [
+      "fx-82LA X",
+      "fx-350LA X"
+    ],
+    "language": "Latin America",
+    "family": "EX"
+  },
+  {
+    "id": "CY291",
+    "name": "fx-82/85/350CE X",
+    "variants": [
+      "fx-82CE X",
+      "fx-85CE X",
+      "fx-350CE X"
+    ],
+    "language": "Czech",
+    "family": "EX"
+  },
+  {
+    "id": "CY266",
+    "name": "fx-82/85/350SP X/X II",
+    "variants": [
+      "fx-82SP X",
+      "fx-85SP X",
+      "fx-350SP X",
+      "fx-82SP X II",
+      "fx-85SP X II",
+      "fx-350SP X II"
+    ],
+    "language": "Spanish",
+    "family": "EX"
+  },
+  {
+    "id": "EY012",
+    "name": "fx-82/85DE CW",
+    "variants": [
+      "fx-82DE CW",
+      "fx-85DE CW"
+    ],
+    "language": "German",
+    "family": "CW"
+  },
+  {
+    "id": "CY215",
+    "name": "fx-82/85DE X",
+    "variants": [
+      "fx-82DE X",
+      "fx-85DE X"
+    ],
+    "language": "German",
+    "family": "EX"
+  },
+  {
+    "id": "EY008",
+    "name": "fx-82/85SP CW",
+    "variants": [
+      "fx-82SP CW",
+      "fx-85SP CW"
+    ],
+    "language": "Spanish",
+    "family": "CW"
+  },
+  {
+    "id": "EY044",
+    "name": "fx-8200 AU",
+    "variants": [
+      "fx-8200 AU"
+    ],
+    "language": "English",
+    "family": "Regional"
+  },
+  {
+    "id": "FY544",
+    "name": "fx-8200 AU II",
+    "variants": [
+      "fx-8200 AU II"
+    ],
+    "language": "English",
+    "family": "Regional"
+  },
+  {
+    "id": "CY256",
+    "name": "fx-82AR X",
+    "variants": [
+      "fx-82AR X"
+    ],
+    "language": "Arabic",
+    "family": "EX"
+  },
+  {
+    "id": "EY036",
+    "name": "fx-82LA CW",
+    "variants": [
+      "fx-82LA CW"
+    ],
+    "language": "Latin America",
+    "family": "CW"
+  },
+  {
+    "id": "EY021",
+    "name": "fx-82NL",
+    "variants": [
+      "fx-82NL"
+    ],
+    "language": "Dutch",
+    "family": "Regional"
+  },
+  {
+    "id": "FY521",
+    "name": "fx-82NL+",
+    "variants": [
+      "fx-82NL+"
+    ],
+    "language": "Dutch",
+    "family": "Regional"
+  },
+  {
+    "id": "EY041",
+    "name": "fx-83/85GT CW",
+    "variants": [
+      "fx-83GT CW",
+      "fx-85GT CW"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "FY540",
+    "name": "fx-83/85GT CW+",
+    "variants": [
+      "fx-83GT CW+",
+      "fx-85GT CW+"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "CY213",
+    "name": "fx-83/85GT X",
+    "variants": [
+      "fx-83GT X",
+      "fx-85GT X"
+    ],
+    "language": "English",
+    "family": "EX"
+  },
+  {
+    "id": "EY014",
+    "name": "fx-87DE CW",
+    "variants": [
+      "fx-87DE CW"
+    ],
+    "language": "German",
+    "family": "CW"
+  },
+  {
+    "id": "CY250",
+    "name": "fx-87DE X",
+    "variants": [
+      "fx-87DE X"
+    ],
+    "language": "German",
+    "family": "EX"
+  },
+  {
+    "id": "EY023",
+    "name": "fx-880BTG",
+    "variants": [
+      "fx-880BTG"
+    ],
+    "language": "Vietnamese",
+    "family": "Regional"
+  },
+  {
+    "id": "FY523",
+    "name": "fx-880BTG PLUS",
+    "variants": [
+      "fx-880BTG PLUS"
+    ],
+    "language": "Vietnamese",
+    "family": "Regional"
+  },
+  {
+    "id": "EY006",
+    "name": "fx-92 Collège",
+    "variants": [
+      "fx-92 Collège"
+    ],
+    "language": "French",
+    "family": "Regional"
+  },
+  {
+    "id": "FY506",
+    "name": "fx-92+ Collège",
+    "variants": [
+      "fx-92+ Collège"
+    ],
+    "language": "French",
+    "family": "Regional"
+  },
+  {
+    "id": "CY295",
+    "name": "fx-92+ Spéciale Collège",
+    "variants": [
+      "fx-92+ Spéciale Collège"
+    ],
+    "language": "French",
+    "family": "Regional"
+  },
+  {
+    "id": "EY007",
+    "name": "fx-92B Secondaire",
+    "variants": [
+      "fx-92B Secondaire"
+    ],
+    "language": "French",
+    "family": "Regional"
+  },
+  {
+    "id": "CY247",
+    "name": "fx-92B Spéciale Collège",
+    "variants": [
+      "fx-92B Spéciale Collège"
+    ],
+    "language": "French",
+    "family": "Regional"
+  },
+  {
+    "id": "CY257",
+    "name": "fx-95AR X",
+    "variants": [
+      "fx-95AR X"
+    ],
+    "language": "Arabic",
+    "family": "EX"
+  },
+  {
+    "id": "FY535",
+    "name": "fx-97SG CW",
+    "variants": [
+      "fx-97SG CW"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "CY297",
+    "name": "fx-97SG X",
+    "variants": [
+      "fx-97SG X"
+    ],
+    "language": "English",
+    "family": "EX"
+  },
+  {
+    "id": "CY294",
+    "name": "fx-991CE X",
+    "variants": [
+      "fx-991CE X"
+    ],
+    "language": "Czech",
+    "family": "EX"
+  },
+  {
+    "id": "FY542",
+    "name": "fx-991CW+ UK",
+    "variants": [
+      "fx-991CW+ UK"
+    ],
+    "language": "English",
+    "family": "CW"
+  },
+  {
+    "id": "EY015",
+    "name": "fx-991DE CW",
+    "variants": [
+      "fx-991DE CW"
+    ],
+    "language": "German",
+    "family": "CW"
+  },
+  {
+    "id": "CY251",
+    "name": "fx-991DE X",
+    "variants": [
+      "fx-991DE X"
+    ],
+    "language": "German",
+    "family": "EX"
+  },
+  {
+    "id": "CY217",
+    "name": "fx-991RS X",
+    "variants": [
+      "fx-991RS X"
+    ],
+    "language": "Russian",
+    "family": "EX"
+  },
+  {
+    "id": "CY241",
+    "name": "fx-JP500",
+    "variants": [
+      "fx-JP500"
+    ],
+    "language": "Japanese",
+    "family": "Regional"
+  },
+  {
+    "id": "EY029",
+    "name": "fx-JP500CW",
+    "variants": [
+      "fx-JP500CW"
+    ],
+    "language": "Japanese",
+    "family": "CW"
+  },
+  {
+    "id": "FY529",
+    "name": "fx-JP500CWS",
+    "variants": [
+      "fx-JP500CWS"
+    ],
+    "language": "Japanese",
+    "family": "CW"
+  },
+  {
+    "id": "CY242",
+    "name": "fx-JP700",
+    "variants": [
+      "fx-JP700"
+    ],
+    "language": "Japanese",
+    "family": "Regional"
+  },
+  {
+    "id": "EY030",
+    "name": "fx-JP700CW",
+    "variants": [
+      "fx-JP700CW"
+    ],
+    "language": "Japanese",
+    "family": "CW"
+  },
+  {
+    "id": "FY530",
+    "name": "fx-JP700CWS",
+    "variants": [
+      "fx-JP700CWS"
+    ],
+    "language": "Japanese",
+    "family": "CW"
+  },
+  {
+    "id": "CY243",
+    "name": "fx-JP900",
+    "variants": [
+      "fx-JP900"
+    ],
+    "language": "Japanese",
+    "family": "Regional"
+  },
+  {
+    "id": "EY031",
+    "name": "fx-JP900CW",
+    "variants": [
+      "fx-JP900CW"
+    ],
+    "language": "Japanese",
+    "family": "CW"
+  },
+  {
+    "id": "FY531",
+    "name": "fx-JP900CWS",
+    "variants": [
+      "fx-JP900CWS"
+    ],
+    "language": "Japanese",
+    "family": "CW"
+  }
+]
