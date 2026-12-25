@@ -126,7 +126,7 @@
       );
     }
 
-    status.textContent = "Checking the latest GitHub release…";
+    status.textContent = "Checking the latest version...";
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 8000);
     try {
@@ -142,7 +142,7 @@
         for (const platform of Object.keys(assetNames))
           disableDownload(platform);
         status.textContent =
-          "The first GitHub release has not been published yet.";
+          "Downloads are temporarily unavailable. Please try again later.";
         return;
       }
       if (!response.ok) throw new Error("Release metadata unavailable");
@@ -169,9 +169,9 @@
       const version = release.tag_name || release.name || config.buildVersion;
       status.textContent = missing.length
         ? `Release ${version}. ${missing.join(" and ")} download is not attached yet.`
-        : `Latest release ${version} · Free download from GitHub`;
+        : `Latest version ${version} - Free Windows and Android downloads`;
     } catch {
-      status.textContent = `Current packaged build v${config.buildVersion || "1.0.0"}. Open Release notes to check the latest version.`;
+      status.textContent = `Version ${config.buildVersion || "1.0.0"} · Free Windows and Android downloads.`;
     } finally {
       clearTimeout(timeout);
     }

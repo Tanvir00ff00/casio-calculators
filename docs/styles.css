@@ -1044,3 +1044,15 @@ summary:focus-visible {
     transform: none;
   }
 }
+
+.model-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.model-card h3 a:hover {
+  text-decoration: underline;
+}
+.model-card:target {
+  border-color: #637650;
+  box-shadow: 0 0 0 2px #63765033;
+}
