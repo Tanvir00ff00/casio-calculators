@@ -171,7 +171,7 @@
         ? `Release ${version}. ${missing.join(" and ")} download is not attached yet.`
         : `Latest version ${version} - Free Windows and Android downloads`;
     } catch {
-      status.textContent = `Version ${config.buildVersion || "1.0.0"} · Free Windows and Android downloads.`;
+      status.textContent = `Version ${config.buildVersion || "1.1.0"} · Free Windows and Android downloads.`;
     } finally {
       clearTimeout(timeout);
     }
