@@ -2,7 +2,7 @@
 // Set repository to "OWNER/REPO" for custom domains or an explicit override.
 window.SITE_CONFIG = {
   repository: "Tanvir00ff00/casio-calculators",
-  buildVersion: "1.1.0",
+  buildVersion: "1.2.0",
   assets: {
     windowsInstaller: "Casio-Calculators-Setup.exe",
     windows: "Casio-Calculators.exe",

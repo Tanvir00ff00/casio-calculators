@@ -7,7 +7,7 @@
 **Free, 100% offline scientific calculator emulator for Windows and Android.**<br />
 Includes **57 bundled CW, EX / X, and regional Casio calculator profiles** with authentic layouts, realistic 3D hardware shells, physical key depression, and built-in auto-updates.
 
-<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/release.svg" alt="Release v1.1.0" /></a>
+<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/release.svg" alt="Release v1.2.0" /></a>
 &nbsp;<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/platforms.svg" alt="Windows x64 and Android 10+" /></a>
 &nbsp;<a href="#included-57-model-profiles"><img src="./assets/badges/models.svg" alt="57 Bundled Model Profiles" /></a>
 &nbsp;<a href="#highlights"><img src="./assets/badges/offline.svg" alt="100% Offline" /></a>
