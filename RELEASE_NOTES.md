@@ -10,6 +10,8 @@ Release builds for Windows x64 and Android 10+ ARM64.
 - Refined Android experience: discreet top-bezel quick menu, adaptive status/navigation bar contrast for light calculator bodies, responsive scrollable modals, dynamic launcher shortcuts, lifecycle-safe RAM auto-save, and event-driven zero-polling rendering.
 - Added LCD display tone options (Classic, Crisp, Night), status icons inside LCD Zoom, QR link copy when displayed by the calculator, accent-folded search, per-model reset, and clickable GitHub profile link (`@Tanvir00ff00`).
 
+- Custom native Windows Installer (`Casio-Calculators-Setup.exe`) in matching dark-charcoal & amber Casio theme with SHA-256 verification, Start Menu & Desktop shortcuts, clean uninstall support, and no admin privileges required, alongside the standalone portable build (`Casio-Calculators.exe`).
+
 The catalog describes included profiles. Full function-by-function verification across every profile remains in progress.
 
-Download `Casio-Calculators.exe` for Windows or `Casio-Calculators.apk` for Android.
+Download `Casio-Calculators-Setup.exe` (Windows Installer), `Casio-Calculators.exe` (Windows Portable), or `Casio-Calculators.apk` (Android).

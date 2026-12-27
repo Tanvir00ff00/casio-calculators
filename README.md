@@ -7,24 +7,20 @@
 **Free, 100% offline scientific calculator emulator for Windows and Android.**<br />
 Includes **57 bundled CW, EX / X, and regional Casio calculator profiles** with authentic layouts, realistic 3D hardware shells, physical key depression, and built-in auto-updates.
 
-[![Latest Release](https://img.shields.io/github/v/release/Tanvir00ff00/casio-calculators?style=for-the-badge&color=e0a83c&labelColor=161b22&label=Release)](https://github.com/Tanvir00ff00/casio-calculators/releases/latest)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows%20x64%20%C2%B7%20Android%2010%2B-3fb950?style=for-the-badge&labelColor=161b22)](https://github.com/Tanvir00ff00/casio-calculators/releases/latest)
-[![Models](https://img.shields.io/badge/Profiles-57%20Models-58a6ff?style=for-the-badge&labelColor=161b22)](#included-57-model-profiles)
-[![Offline](https://img.shields.io/badge/Mode-100%25%20Offline-8b949e?style=for-the-badge&labelColor=161b22)](#highlights)
+<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/release.svg" alt="Release v1.1.0" /></a>
+&nbsp;<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/platforms.svg" alt="Windows x64 and Android 10+" /></a>
+&nbsp;<a href="#included-57-model-profiles"><img src="./assets/badges/models.svg" alt="57 Bundled Model Profiles" /></a>
+&nbsp;<a href="#highlights"><img src="./assets/badges/offline.svg" alt="100% Offline" /></a>
 
-<br />
+<br /><br />
 
-<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.exe">
-  <img src="https://img.shields.io/badge/Download_for_Windows_(.EXE)-e0a83c?style=for-the-badge&logo=windows11&logoColor=111214" alt="Download for Windows" />
-</a>
+<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators-Setup.exe"><img src="./assets/badges/btn-win-setup.svg" alt="Download Windows Installer (.EXE)" /></a>
 &nbsp;
-<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.apk">
-  <img src="https://img.shields.io/badge/Download_for_Android_(.APK)-3fb950?style=for-the-badge&logo=android&logoColor=111214" alt="Download for Android" />
-</a>
+<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.exe"><img src="./assets/badges/btn-win-portable.svg" alt="Download Windows Portable (.EXE)" /></a>
 &nbsp;
-<a href="https://tanvir00ff00.github.io/casio-calculators/">
-  <img src="https://img.shields.io/badge/Visit_Website-21262d?style=for-the-badge&logo=googlechrome&logoColor=f0f6fc" alt="Visit Website" />
-</a>
+<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.apk"><img src="./assets/badges/btn-android.svg" alt="Download Android App (.APK)" /></a>
+&nbsp;
+<a href="https://tanvir00ff00.github.io/casio-calculators/"><img src="./assets/badges/btn-website.svg" alt="Visit Website" /></a>
 
 <br /><br />
 
@@ -38,11 +34,12 @@ Includes **57 bundled CW, EX / X, and regional Casio calculator profiles** with 
 
 Every download button always points directly to the **latest published release**:
 
-| Platform | Package | Requirements | Direct Download |
-| :--- | :--- | :--- | :--- |
-| **Windows** | `Casio-Calculators.exe` | Windows 10 / 11 (64-bit, portable — no installer required) | [**Download Latest `.exe`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.exe) |
-| **Android** | `Casio-Calculators.apk` | Android 10+ (ARM64) | [**Download Latest `.apk`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.apk) |
-| **Checksums** | `SHA256SUMS.txt` | Verify integrity of downloaded binaries | [**View Release & Notes**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest) |
+| Platform | Edition | Package | Details | Direct Download |
+| :--- | :--- | :--- | :--- | :--- |
+| **Windows** | **Installer** *(Recommended)* | `Casio-Calculators-Setup.exe` | Windows 10/11 x64 · Custom dark-theme setup, Start Menu & Desktop shortcuts, clean uninstall, no admin required | [**Download Installer `.exe`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators-Setup.exe) |
+| **Windows** | **Portable** | `Casio-Calculators.exe` | Windows 10/11 x64 · Single standalone file, zero installation, run from anywhere | [**Download Portable `.exe`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.exe) |
+| **Android** | **Signed APK** | `Casio-Calculators.apk` | Android 10+ (ARM64) · Same 3D look, physical button press & tactile vibration | [**Download Android `.apk`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.apk) |
+| **Checksums** | **SHA-256** | `SHA256SUMS.txt` | Verify integrity of all downloaded binaries | [**View Release & Notes**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest) |
 
 ---
 

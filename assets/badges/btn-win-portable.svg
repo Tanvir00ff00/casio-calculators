@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="40" viewBox="0 0 214 40" role="img" aria-label="Windows Portable (.EXE)">
+  <rect x="0.5" y="0.5" width="213" height="39" rx="9" fill="#21262d" stroke="#3d444d"/>
+  <g transform="translate(15, 12) scale(0.76)" fill="#e0a83c">
+  <rect x="0" y="0" width="9" height="9" rx="1"/>
+  <rect x="11" y="0" width="9" height="9" rx="1"/>
+  <rect x="0" y="11" width="9" height="9" rx="1"/>
+  <rect x="11" y="11" width="9" height="9" rx="1"/>
+</g>
+  <text x="117.0" y="24.5" fill="#f0f6fc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Windows Portable (.EXE)</text>
+</svg>

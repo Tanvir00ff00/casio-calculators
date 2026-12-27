@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="40" viewBox="0 0 188 40" role="img" aria-label="Android App (.APK)">
+  <rect x="0.5" y="0.5" width="187" height="39" rx="9" fill="#238636" stroke="#3fb950"/>
+  <g transform="translate(14, 10) scale(0.75)" fill="#ffffff">
+  <path d="M17.523 15.341a1.05 1.05 0 1 1-1.05-1.05 1.05 1.05 0 0 1 1.05 1.05zm-9.046 0a1.05 1.05 0 1 1-1.05-1.05 1.05 1.05 0 0 1 1.05 1.05zm9.4-4.294 1.88-3.257a.4.4 0 0 0-.693-.4l-1.91 3.307a11.7 11.7 0 0 0-10.308 0L4.936 7.39a.4.4 0 0 0-.693.4l1.88 3.257A10.95 10.95 0 0 0 1 19.6h22a10.95 10.95 0 0 0-5.123-8.553z"/>
+</g>
+  <text x="104.0" y="24.5" fill="#ffffff" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Android App (.APK)</text>
+</svg>

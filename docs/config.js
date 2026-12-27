@@ -4,6 +4,7 @@ window.SITE_CONFIG = {
   repository: "Tanvir00ff00/casio-calculators",
   buildVersion: "1.1.0",
   assets: {
+    windowsInstaller: "Casio-Calculators-Setup.exe",
     windows: "Casio-Calculators.exe",
     android: "Casio-Calculators.apk",
   },

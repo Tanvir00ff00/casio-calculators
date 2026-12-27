@@ -754,8 +754,14 @@
         <div class="nav-links">
           <a href="#models">Models</a>
           <a href="#faq" class="desktop-link">Questions</a>
-          <a href="#downloads" class="nav-download"
-            >Download <span aria-hidden="true">↗</span></a
+          <a
+            href="#downloads"
+            class="nav-download"
+            data-smart-download="nav"
+            aria-label="Download Casio Calculators"
+            ><span class="smart-dl-icon" aria-hidden="true"
+              ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span
+            ><span class="smart-dl-label">Download</span></a
           >
         </div>
       </nav>
@@ -772,44 +778,49 @@
             profiles, with calculator resources stored on your device.
           </p>
           <div class="hero-actions">
-            <a class="button button-dark" href="#downloads"
-              >Get the app <span aria-hidden="true">↗</span></a
+            <a
+              class="button button-dark"
+              href="#downloads"
+              data-smart-download="hero"
+              ><span class="smart-dl-icon" aria-hidden="true"
+                ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg></span
+              ><span class="smart-dl-label">Get the app</span></a
             >
             <a class="text-link" href="#models"
               >Explore the models <span aria-hidden="true">↓</span></a
             >
           </div>
-          <p class="hero-note">
+          <p class="hero-note" data-smart-note>
             Free download <span aria-hidden="true">·</span> Calculator resources
             included
           </p>
         </div>
         <div
           class="hero-visual"
-          aria-label="Previews of the included CW and EX calculator layouts"
+          aria-label="Real 3D hardware previews of the included CW and EX calculator profiles"
         >
           <div class="visual-disc"></div>
           <div class="visual-grid"></div>
           <div class="hero-calculator calculator-cw">
-            <div class="device-front">
-              <img
-                src="assets/models/EY005.svg"
-                alt="fx-570/991CW calculator layout"
-                fetchpriority="high"
-              />
-            </div>
+            <img
+              src="assets/hero-991cw.png"
+              width="436"
+              height="789"
+              alt="Casio fx-570/991CW 3D calculator running live calculation"
+              fetchpriority="high"
+            />
           </div>
           <div class="hero-calculator calculator-ex">
-            <div class="device-front">
-              <img
-                src="assets/models/CY234.svg"
-                alt="fx-570/991EX calculator layout"
-                fetchpriority="high"
-              />
-            </div>
+            <img
+              src="assets/hero-991ex.png"
+              width="441"
+              height="792"
+              alt="Casio fx-570/991EX 3D calculator running live calculation"
+              fetchpriority="high"
+            />
           </div>
           <div class="visual-caption">
-            <span class="caption-dot"></span> CW & EX / X model profiles
+            <span class="caption-dot"></span> 3D CW & EX / X model profiles
           </div>
         </div>
       </section>
@@ -845,46 +856,77 @@
           <div class="download-cards">
             <article class="download-card">
               <div class="platform-top">
-                <span class="platform-symbol" aria-hidden="true">⊞</span
-                ><span class="file-type">.EXE</span>
+                <span class="platform-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <rect x="2" y="2" width="9.2" height="9.2" rx="1.2" />
+                    <rect x="12.8" y="2" width="9.2" height="9.2" rx="1.2" />
+                    <rect x="2" y="12.8" width="9.2" height="9.2" rx="1.2" />
+                    <rect x="12.8" y="12.8" width="9.2" height="9.2" rx="1.2" />
+                  </svg>
+                </span>
+                <span class="file-type">INSTALLER · PORTABLE</span>
               </div>
               <h3>Windows</h3>
               <p class="platform-description">
-                A desktop calculator collection for study and everyday
-                calculations.
+                Floating 3D scientific calculator collection with Spotlight
+                switcher, tactile key press, and built-in auto-updates.
               </p>
               <p class="platform-spec">
-                64-bit Windows <span aria-hidden="true">·</span>
-                <span data-size="windows">78.9 MB</span>
+                Windows 10 / 11 (64-bit) <span aria-hidden="true">·</span>
+                Setup <span data-size="windowsInstaller">81.5 MB</span>
+                <span aria-hidden="true">·</span>
+                Portable <span data-size="windows">78.9 MB</span>
               </p>
-              <a
-                class="button button-mint download-button"
-                data-download="windows"
-                href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.exe"
-                >Download for Windows <span aria-hidden="true">↓</span></a
-              >
+              <div class="download-actions">
+                <a
+                  class="button button-mint download-button"
+                  data-download="windowsInstaller"
+                  href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators-Setup.exe"
+                  >Download Installer (.EXE) <span aria-hidden="true">↓</span></a
+                >
+                <a
+                  class="button button-ghost download-button"
+                  data-download="windows"
+                  href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.exe"
+                  >Download Portable (.EXE) <span aria-hidden="true">↓</span></a
+                >
+              </div>
             </article>
             <article class="download-card">
               <div class="platform-top">
-                <span class="platform-symbol android-symbol" aria-hidden="true"
-                  >▯</span
-                ><span class="file-type">.APK</span>
+                <span
+                  class="platform-icon platform-icon-android"
+                  aria-hidden="true"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M17.523 15.341a1.05 1.05 0 1 1-1.05-1.05 1.05 1.05 0 0 1 1.05 1.05zm-9.046 0a1.05 1.05 0 1 1-1.05-1.05 1.05 1.05 0 0 1 1.05 1.05zm9.4-4.294 1.88-3.257a.4.4 0 0 0-.693-.4l-1.91 3.307a11.7 11.7 0 0 0-10.308 0L4.936 7.39a.4.4 0 0 0-.693.4l1.88 3.257A10.95 10.95 0 0 0 1 19.6h22a10.95 10.95 0 0 0-5.123-8.553z"
+                    />
+                  </svg>
+                </span>
+                <span class="file-type">.APK</span>
               </div>
               <h3>Android</h3>
               <p class="platform-description">
-                Take the same model collection with you on your Android phone.
+                The same 57-model 3D hardware look, physical key depression, and
+                crisp tactile vibration on your Android phone.
               </p>
               <p class="platform-spec">
                 Android 10+ <span aria-hidden="true">·</span> ARM64
                 <span aria-hidden="true">·</span>
                 <span data-size="android">79.3 MB</span>
               </p>
-              <a
-                class="button button-mint download-button"
-                data-download="android"
-                href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.apk"
-                >Download for Android <span aria-hidden="true">↓</span></a
-              >
+              <div class="download-actions">
+                <a
+                  class="button button-mint download-button"
+                  data-download="android"
+                  href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.apk"
+                  >Download for Android (.APK) <span aria-hidden="true">↓</span></a
+                >
+                <p class="download-hint">
+                  Signed release APK · In-app update checks included
+                </p>
+              </div>
             </article>
           </div>
           <div class="release-row">

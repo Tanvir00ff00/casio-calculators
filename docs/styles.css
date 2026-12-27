@@ -107,12 +107,41 @@ summary:focus-visible {
   color: #6c794f;
 }
 .nav-download {
-  padding: 11px 16px;
-  border: 1px solid #bcc6b8;
-  border-radius: 7px;
+  padding: 10px 15px;
+  background: var(--ink);
+  color: #f4f6f0;
+  border: 1px solid #172a29;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: background 0.18s ease;
 }
-.nav-download span {
-  margin-left: 14px;
+.nav-links > a.nav-download:hover {
+  background: #2c4842;
+  color: #ffffff;
+}
+.smart-dl-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+.smart-dl-icon svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+}
+.button-dark {
+  gap: 10px;
+}
+.button-dark .smart-dl-icon,
+.button-dark .smart-dl-icon svg {
+  width: 16px;
+  height: 16px;
 }
 .hero {
   display: grid;
@@ -223,64 +252,40 @@ summary:focus-visible {
 }
 .hero-calculator {
   position: absolute;
-  padding: 4px 4px 8px;
-  border-radius: 25px 25px 31px 31px;
-  background: linear-gradient(
-    135deg,
-    #737578 0%,
-    #383a3d 25%,
-    #16181b 65%,
-    #090b0d 100%
-  );
   transform-style: preserve-3d;
-  box-shadow:
-    inset 1px 1px 1px #ffffff80,
-    inset -2px -2px 2px #000000a6,
-    2px 3px 0 #303235,
-    5px 7px 0 #1b1d20,
-    8px 11px 0 #0d1012,
-    12px 25px 24px #15251b38;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+  filter:
+    drop-shadow(0 18px 26px rgba(15, 30, 21, 0.28))
+    drop-shadow(0 4px 8px rgba(15, 30, 21, 0.18));
 }
-.hero-calculator::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  background: linear-gradient(
-    118deg,
-    #ffffff26,
-    transparent 28%,
-    transparent 75%,
-    #00000020
-  );
-  box-shadow: inset 0 1px 2px #ffffff73;
-}
-.device-front {
-  overflow: hidden;
-  border-radius: 21px 21px 26px 26px;
-  background: #3a3a3a;
-}
-.device-front img {
+.hero-calculator img {
   display: block;
   width: 100%;
   height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 .calculator-cw {
-  left: 42px;
-  top: 38px;
-  width: 223px;
+  left: 34px;
+  top: 28px;
+  width: 234px;
   height: auto;
-  transform: rotateX(9deg) rotateY(-13deg) rotateZ(-10deg);
+  transform: rotateX(6deg) rotateY(-9deg) rotateZ(-8deg);
   z-index: 2;
 }
+.calculator-cw:hover {
+  transform: translateY(-6px) rotateX(4deg) rotateY(-6deg) rotateZ(-7deg);
+}
 .calculator-ex {
-  left: 263px;
-  top: 89px;
-  width: 210px;
+  left: 256px;
+  top: 76px;
+  width: 220px;
   height: auto;
-  transform: rotateX(8deg) rotateY(13deg) rotateZ(9deg);
+  transform: rotateX(5deg) rotateY(9deg) rotateZ(7.5deg);
   z-index: 1;
+}
+.calculator-ex:hover {
+  transform: translateY(-6px) rotateX(3deg) rotateY(6deg) rotateZ(6.5deg);
 }
 .visual-caption {
   position: absolute;
@@ -379,30 +384,47 @@ summary:focus-visible {
   border: 1px solid #3c514b;
   border-radius: 13px;
   padding: 28px;
+  display: flex;
+  flex-direction: column;
 }
 .platform-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
 }
-.platform-symbol {
-  font-size: 37px;
-  line-height: 1;
+.platform-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #1a2d2b;
+  border: 1px solid #38514b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: #c8e5c8;
 }
-.android-symbol {
-  font-size: 49px;
-  line-height: 0.75;
+.platform-icon svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+.platform-icon-android {
+  color: #a4e4b1;
+}
+.platform-icon-android svg {
+  width: 25px;
+  height: 25px;
 }
 .file-type {
   font-size: 10px;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: 0.9px;
   color: #b1c7b9;
-  padding: 5px 8px;
+  padding: 5px 9px;
   border: 1px solid #53685f;
-  border-radius: 4px;
+  border-radius: 5px;
+  white-space: nowrap;
 }
 .download-card h3 {
   margin: 0 0 12px;
@@ -412,6 +434,7 @@ summary:focus-visible {
 }
 .platform-description {
   max-width: 340px;
+  min-height: 44px;
   font-size: 12px;
   line-height: 1.8;
   color: #b6c6ba;
@@ -424,8 +447,13 @@ summary:focus-visible {
   gap: 7px;
   font-size: 10px;
   color: #a5bcab;
-  margin-top: 24px;
-  margin-bottom: 17px;
+  margin-top: 20px;
+  margin-bottom: 18px;
+}
+.download-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 .button-mint {
   background: var(--mint);
@@ -435,6 +463,25 @@ summary:focus-visible {
 }
 .button-mint:hover {
   background: #d1f2d8;
+}
+.button-ghost {
+  background: #1a2d2b;
+  color: #d6e7da;
+  border: 1px solid #415852;
+  width: 100%;
+  font-size: 11.5px;
+  padding: 13px 20px;
+}
+.button-ghost:hover {
+  background: #263f3c;
+  border-color: #5b7870;
+}
+.download-hint {
+  margin: 4px 0 0;
+  font-size: 10.5px;
+  line-height: 1.6;
+  color: #9bb3a2;
+  text-align: center;
 }
 .button[aria-disabled="true"] {
   opacity: 0.55;
@@ -904,6 +951,15 @@ summary:focus-visible {
     gap: 20px;
   }
 }
+@media (max-width: 680px) {
+  .download-cards {
+    grid-template-columns: 1fr;
+  }
+  .platform-description {
+    min-height: 0;
+    max-width: none;
+  }
+}
 @media (max-width: 480px) {
   .hero h1 {
     font-size: clamp(49px, 14vw, 58px);
@@ -918,13 +974,12 @@ summary:focus-visible {
     font-size: 10px;
   }
   .nav-download {
-    padding: 10px 12px;
+    padding: 9px 12px;
+    font-size: 12px;
+    gap: 6px;
   }
   .nav-links {
-    gap: 16px;
-  }
-  .nav-download span {
-    margin-left: 8px;
+    gap: 14px;
   }
   .download-cards {
     grid-template-columns: 1fr;
