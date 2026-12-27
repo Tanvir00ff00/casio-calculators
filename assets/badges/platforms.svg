@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="303" height="28" viewBox="0 0 303 28" role="img" aria-label="PLATFORMS: Windows x64 · Android 10+">
-  <clipPath id="r"><rect width="303" height="28" rx="6" fill="#fff"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="363" height="28" viewBox="0 0 363 28" role="img" aria-label="PLATFORMS: Windows x64 · Android 10+ · Linux x64">
+  <clipPath id="r"><rect width="363" height="28" rx="6" fill="#fff"/></clipPath>
   <g clip-path="url(#r)">
     <rect width="89" height="28" fill="#161b22"/>
-    <rect x="89" width="214" height="28" fill="#238636"/>
-    <rect x="0.5" y="0.5" width="302" height="27" rx="5.5" fill="none" stroke="#ffffff24"/>
+    <rect x="89" width="274" height="28" fill="#238636"/>
+    <rect x="0.5" y="0.5" width="362" height="27" rx="5.5" fill="none" stroke="#ffffff24"/>
   </g>
   <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
     <text x="44.5" y="18" fill="#c9d1d9">PLATFORMS</text>
-    <text x="196.0" y="18" fill="#ffffff" font-weight="700">Windows x64 · Android 10+</text>
+    <text x="226.0" y="18" fill="#ffffff" font-weight="700">Windows x64 · Android 10+ · Linux x64</text>
   </g>
 </svg>

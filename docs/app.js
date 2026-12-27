@@ -66,8 +66,17 @@
     windowsInstaller: "Casio-Calculators-Setup.exe",
     windows: "Casio-Calculators.exe",
     android: "Casio-Calculators.apk",
+    linuxDeb: "Casio-Calculators.deb",
+    linux: "Casio-Calculators-Linux-x64.tar.gz",
   };
   const assetNames = { ...defaultAssets, ...config.assets };
+  const downloadLabels = {
+    windowsInstaller: "Windows Installer",
+    windows: "Windows Portable",
+    android: "Android",
+    linuxDeb: "Linux Package",
+    linux: "Linux Portable",
+  };
 
   const ICON_DOWNLOAD =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>';
@@ -106,7 +115,10 @@
     if (platformKey === "android") {
       if (navBtn) {
         navBtn.href = url;
-        navBtn.setAttribute("aria-label", "Download Casio Calculators for Android (.APK)");
+        navBtn.setAttribute(
+          "aria-label",
+          "Download Casio Calculators for Android (.APK)",
+        );
         const icon = navBtn.querySelector(".smart-dl-icon");
         const label = navBtn.querySelector(".smart-dl-label");
         if (icon) icon.innerHTML = ICON_ANDROID;
@@ -126,7 +138,10 @@
     } else if (platformKey === "windowsInstaller") {
       if (navBtn) {
         navBtn.href = url;
-        navBtn.setAttribute("aria-label", "Download Casio Calculators Windows Installer (.EXE)");
+        navBtn.setAttribute(
+          "aria-label",
+          "Download Casio Calculators Windows Installer (.EXE)",
+        );
         const icon = navBtn.querySelector(".smart-dl-icon");
         const label = navBtn.querySelector(".smart-dl-label");
         if (icon) icon.innerHTML = ICON_WINDOWS;
@@ -234,12 +249,7 @@
       const missing = [];
       for (const [platform, name] of Object.entries(assetNames)) {
         const asset = (release.assets || []).find((item) => item.name === name);
-        const label =
-          platform === "windowsInstaller"
-            ? "Windows Installer"
-            : platform === "windows"
-              ? "Windows Portable"
-              : "Android";
+        const label = downloadLabels[platform] || platform;
         if (!asset) {
           missing.push(label);
           disableDownload(platform);
@@ -262,9 +272,9 @@
       const version = release.tag_name || release.name || config.buildVersion;
       status.textContent = missing.length
         ? `Release ${version}. ${missing.join(" and ")} download is not attached yet.`
-        : `Latest version ${version} - Free Windows and Android downloads`;
+        : `Latest version ${version} - Free Windows, Android, and Linux downloads`;
     } catch {
-      status.textContent = `Version ${config.buildVersion || "1.2.0"} · Free Windows and Android downloads.`;
+      status.textContent = `Version ${config.buildVersion || "1.2.1"} · Free Windows, Android, and Linux downloads.`;
     } finally {
       clearTimeout(timeout);
     }

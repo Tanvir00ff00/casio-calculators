@@ -4,11 +4,11 @@
 
 # Casio Calculator Emulator
 
-**Free, 100% offline scientific calculator emulator for Windows and Android.**<br />
+**Free, 100% offline scientific calculator emulator for Windows, Android, and Linux.**<br />
 Includes **57 bundled CW, EX / X, and regional Casio calculator profiles** with authentic layouts, realistic 3D hardware shells, physical key depression, and built-in auto-updates.
 
-<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/release.svg" alt="Release v1.2.0" /></a>
-&nbsp;<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/platforms.svg" alt="Windows x64 and Android 10+" /></a>
+<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/release.svg" alt="Release v1.2.1" /></a>
+&nbsp;<a href="https://github.com/Tanvir00ff00/casio-calculators/releases/latest"><img src="./assets/badges/platforms.svg" alt="Windows x64, Android 10+, and Linux x64" /></a>
 &nbsp;<a href="#included-57-model-profiles"><img src="./assets/badges/models.svg" alt="57 Bundled Model Profiles" /></a>
 &nbsp;<a href="#highlights"><img src="./assets/badges/offline.svg" alt="100% Offline" /></a>
 
@@ -39,6 +39,8 @@ Every download button always points directly to the **latest published release**
 | **Windows** | **Installer** *(Recommended)* | `Casio-Calculators-Setup.exe` | Windows 10/11 x64 · Custom dark-theme setup, Start Menu & Desktop shortcuts, clean uninstall, no admin required | [**Download Installer `.exe`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators-Setup.exe) |
 | **Windows** | **Portable** | `Casio-Calculators.exe` | Windows 10/11 x64 · Single standalone file, zero installation, run from anywhere | [**Download Portable `.exe`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.exe) |
 | **Android** | **Signed APK** | `Casio-Calculators.apk` | Android 10+ (ARM64) · Same 3D look, physical button press & tactile vibration | [**Download Android `.apk`**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.apk) |
+| **Linux** | **Debian package** | `Casio-Calculators.deb` | Ubuntu 24.04 x64 · App menu entry | [**Download .deb**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators.deb) |
+| **Linux** | **Portable archive** | `Casio-Calculators-Linux-x64.tar.gz` | Ubuntu 24.04 x64 · Extract and run `casio-calculators` | [**Download .tar.gz**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest/download/Casio-Calculators-Linux-x64.tar.gz) |
 | **Checksums** | **SHA-256** | `SHA256SUMS.txt` | Verify integrity of all downloaded binaries | [**View Release & Notes**](https://github.com/Tanvir00ff00/casio-calculators/releases/latest) |
 
 ---
